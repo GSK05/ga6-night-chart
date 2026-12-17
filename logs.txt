@@ -9010,3 +9010,6 @@
 2026-12-17 21:40:29 EVENT [warn] takeover: AWS watcher went quiet — GitHub Actions backup is now checking every 30s
 2026-12-17 21:40:31 chart is OPEN (best so far 0, attempt 1/30)
 2026-12-17 21:40:31 EVENT [success] chart_open: Chart is OPEN — actions watcher is extracting and submitting now
+2026-12-17 21:40:55 extraction incomplete (assignment='c8d36dde3e4acc5f3613ae17', 0/? dates; resp=0 nodes=2 tips=0 libs=[]); trying LLM fallback
+2026-12-17 21:40:58 gemini fallback (gemini-3.5-flash-lite): 6 dates
+2026-12-17 21:40:58 after fallback: 6 dates
