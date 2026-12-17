@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797133941836-aws",
-  "t": "2026-12-13T03:52:21Z",
-  "host": "aws",
-  "level": "info",
-  "kind": "started",
-  "text": "Watcher started on aws: checking every 30s"
- },
- {
   "id": "1797187024100-actions",
   "t": "2026-12-13T18:37:04Z",
   "host": "actions",
@@ -478,5 +470,13 @@
   "level": "error",
   "kind": "attempt_cap",
   "text": "All 30 attempts used while the chart was open; still watching"
+ },
+ {
+  "id": "1797543629798-actions",
+  "t": "2026-12-17T21:40:29Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
  }
 ]
