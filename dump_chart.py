@@ -28,7 +28,7 @@ OUT = os.environ.get("OUT_DIR", HERE)
 
 P = {k: v[0] for k, v in urllib.parse.parse_qs(QUERY).items()}
 GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-flash-latest").strip()
+GEMINI_MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite").strip()
 CLAUDE_TOKEN = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN", "").strip()
 CLAUDE_BIN = os.environ.get("CLAUDE_BIN", "claude")
 CLAUDE_MODEL = os.environ.get("CLAUDE_MODEL", "sonnet")
@@ -556,7 +556,7 @@ def gemini_extract(dump, shots, partial, assignment_hint):
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
                                  "maxOutputTokens": 2048}}
-    for model in dict.fromkeys([GEMINI_MODEL, "gemini-2.5-flash"]):
+    for model in dict.fromkeys([GEMINI_MODEL, "gemini-4-hydrogen"]):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
             code, raw = http_abs("POST", url, body, {"x-goog-api-key": GEMINI_KEY}, timeout=120)
