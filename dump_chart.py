@@ -436,7 +436,7 @@ def find_assignment(objs, text):
                 for k, v in o.items():
                     if re.fullmatch(r"assignment(_?id)?", str(k), re.I) and isinstance(v, str) and v:
                         return v
-    m = re.search(r"(?:assignment|ID)\s*(?:id)?\s*[:#]?\s*([A-Za-z0-9][A-Za-z0-9_-]{3,40})", text, re.I)
+    m = re.search(r"\b(?:assignment(?:\s+id)?|id)\s*[:#]\s*([A-Za-z0-9][A-Za-z0-9_-]{3,40})", text, re.I)
     return m.group(1) if m else None
 
 
@@ -555,7 +555,7 @@ def gemini_extract(dump, shots, partial, assignment_hint):
             pass
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json",
-                                 "maxOutputTokens": 2048}}
+                                 "maxOutputTokens": 4096}}
     for model in dict.fromkeys([GEMINI_MODEL, "gemini-4-hydrogen"]):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
@@ -703,7 +703,7 @@ def primary_alive():
 
 
 CHECK_INTERVAL = int(os.environ.get("CHECK_SECONDS", "30"))
-MAX_ATTEMPTS = int(os.environ.get("MAX_ATTEMPTS", "8"))
+MAX_ATTEMPTS = int(os.environ.get("MAX_ATTEMPTS", "30"))
 
 
 def main():
