@@ -9427,3 +9427,26 @@
 2026-12-17 23:09:34 chart is OPEN (best so far 0, attempt 31/30)
 2026-12-17 23:09:34 attempt cap reached; still watching status
 2026-12-17 23:09:34 EVENT [error] attempt_cap: All 30 attempts used while the chart was open; still watching
+2026-12-17 23:10:06 chart is OPEN (best so far 0, attempt 31/30)
+2026-12-17 23:10:06 attempt cap reached; still watching status
+2026-12-17 23:10:37 chart is OPEN (best so far 0, attempt 31/30)
+2026-12-17 23:10:37 attempt cap reached; still watching status
+2026-12-17 23:11:08 chart is OPEN (best so far 0, attempt 31/30)
+2026-12-17 23:11:08 attempt cap reached; still watching status
+2026-12-17 23:11:39 chart is OPEN (best so far 0, attempt 31/30)
+2026-12-17 23:11:39 attempt cap reached; still watching status
+2026-12-17 23:12:09 chart is OPEN (best so far 0, attempt 31/30)
+2026-12-17 23:12:09 attempt cap reached; still watching status
+2026-12-17 23:12:40 chart is OPEN (best so far 0, attempt 31/30)
+2026-12-17 23:12:40 attempt cap reached; still watching status
+2026-12-17 23:13:11 no chart open
+2026-12-17 23:13:41 no chart open
+2026-12-17 23:14:13 no chart open
+2026-12-17 23:14:44 no chart open
+2026-12-17 23:15:15 no chart open
+2026-12-17 23:15:46 no chart open
+2026-12-17 23:16:16 no chart open
+2026-12-17 23:16:47 no chart open
+2026-12-17 23:17:18 no chart open
+2026-12-17 23:17:49 no chart open
+2026-12-17 23:18:19 no chart open
