@@ -8841,3 +8841,9 @@
 2026-12-17 20:15:49 after fallback: 6 dates
 2026-12-17 20:15:50 graded: 0/12 exact, best mark 0
 2026-12-17 20:15:50 EVENT [warn] graded: Submitted 6 dates: 0/12 exact, best mark 0
+2026-12-17 20:16:22 chart is OPEN (best so far 0, attempt 4/30)
+2026-12-17 20:16:44 extraction incomplete (assignment='c8d36dde3e4acc5f3613ae17', 0/? dates); trying LLM fallback
+2026-12-17 20:16:45 gemini fallback (gemini-3.5-flash-lite): 6 dates
+2026-12-17 20:16:45 after fallback: 6 dates
+2026-12-17 20:16:45 graded: 0/12 exact, best mark 0
+2026-12-17 20:16:45 EVENT [warn] graded: Submitted 6 dates: 0/12 exact, best mark 0
