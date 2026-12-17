@@ -462,7 +462,9 @@ def llm_prompt(dump, partial, assignment_hint, image_note):
         f"Partial extraction so far: {json.dumps(partial)[:1500]}\n"
         f"Page text: {page.get('text', '')[:6000]}\n"
         f"Tooltips: {' | '.join(dump.get('tooltips', []))[:3000]}\n"
-        f"Chart data: {json.dumps(page.get('libs', {}))[:12000]}"
+        f"Chart data: {json.dumps(page.get('libs', {}))[:12000]}\n"
+        f"DOM nodes: {json.dumps(page.get('nodes', []))[:20000]}\n"
+        f"API responses: {json.dumps(dump.get('responses', []))[:20000]}"
     )
 
 
@@ -625,7 +627,9 @@ def extract():
     need_llm = len(values) < 3 or not assignment or (expected and len(values) < len(expected))
     if need_llm:
         log(f"extraction incomplete (assignment={assignment!r}, "
-            f"{len(values)}/{len(expected) if expected else '?'} dates); trying LLM fallback")
+            f"{len(values)}/{len(expected) if expected else '?'} dates; "
+            f"resp={len(dump.get('responses',[]))} nodes={len(dump.get('page',{}).get('nodes',[]))} "
+            f"tips={len(dump.get('tooltips',[]))} libs={list(dump.get('page',{}).get('libs',{}).keys())}); trying LLM fallback")
         llm = claude_extract(dump, shots, values, assignment) or gemini_extract(dump, shots, values, assignment)
         if llm:
             merged = dict(llm.get("values", {}))
