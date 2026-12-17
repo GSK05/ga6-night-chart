@@ -184,11 +184,11 @@
   "text": "3 status checks in a row failed (RuntimeError: status HTTP 500)"
  },
  {
-  "id": "1797469905901-actions",
-  "t": "2026-12-17T01:11:45Z",
+  "id": "1797486373759-actions",
+  "t": "2026-12-17T05:46:13Z",
   "host": "actions",
-  "level": "info",
-  "kind": "status_ok",
-  "text": "GA6 status checks are working again"
+  "level": "warn",
+  "kind": "takeover",
+  "text": "AWS watcher went quiet \u2014 GitHub Actions backup is now checking every 30s"
  }
 ]
