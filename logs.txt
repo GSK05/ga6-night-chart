@@ -8961,3 +8961,9 @@
 2026-12-17 20:37:09 gemini fallback error: TimeoutError
 2026-12-17 20:37:09 attempt failed: RuntimeError could not extract assignment/values (assignment='c8d36dde3e4acc5f3613ae17', dates=0)
 2026-12-17 20:37:09 EVENT [error] attempt_failed: Attempt 23/30 failed: RuntimeError: could not extract assignment/values (assignment='c8d36dde3e4acc5f3613ae17', dates=0)
+2026-12-17 20:37:42 chart is OPEN (best so far 0, attempt 24/30)
+2026-12-17 20:38:03 extraction incomplete (assignment='c8d36dde3e4acc5f3613ae17', 0/? dates); trying LLM fallback
+2026-12-17 20:38:04 gemini fallback (gemini-3.5-flash-lite): 6 dates
+2026-12-17 20:38:04 after fallback: 6 dates
+2026-12-17 20:38:05 graded: 0/12 exact, best mark 0
+2026-12-17 20:38:05 EVENT [warn] graded: Submitted 6 dates: 0/12 exact, best mark 0
