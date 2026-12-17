@@ -7116,3 +7116,100 @@
 2026-12-17 00:06:26 chart is OPEN (best so far 0, attempt 9/8)
 2026-12-17 00:06:26 attempt cap reached; still watching status
 2026-12-17 00:06:26 EVENT [error] attempt_cap: All 8 attempts used while the chart was open; still watching
+2026-12-17 00:06:58 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:06:58 attempt cap reached; still watching status
+2026-12-17 00:07:28 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:07:28 attempt cap reached; still watching status
+2026-12-17 00:07:59 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:07:59 attempt cap reached; still watching status
+2026-12-17 00:08:29 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:08:29 attempt cap reached; still watching status
+2026-12-17 00:09:00 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:09:00 attempt cap reached; still watching status
+2026-12-17 00:09:31 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:09:31 attempt cap reached; still watching status
+2026-12-17 00:10:01 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:10:01 attempt cap reached; still watching status
+2026-12-17 00:10:32 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:10:32 attempt cap reached; still watching status
+2026-12-17 00:11:03 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:11:03 attempt cap reached; still watching status
+2026-12-17 00:11:33 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:11:33 attempt cap reached; still watching status
+2026-12-17 00:12:04 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:12:04 attempt cap reached; still watching status
+2026-12-17 00:12:34 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:12:34 attempt cap reached; still watching status
+2026-12-17 00:13:05 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:13:05 attempt cap reached; still watching status
+2026-12-17 00:13:36 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:13:36 attempt cap reached; still watching status
+2026-12-17 00:14:06 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:14:06 attempt cap reached; still watching status
+2026-12-17 00:14:37 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:14:37 attempt cap reached; still watching status
+2026-12-17 00:15:07 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:15:07 attempt cap reached; still watching status
+2026-12-17 00:15:38 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:15:38 attempt cap reached; still watching status
+2026-12-17 00:16:08 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:16:08 attempt cap reached; still watching status
+2026-12-17 00:16:39 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:16:39 attempt cap reached; still watching status
+2026-12-17 00:17:09 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:17:09 attempt cap reached; still watching status
+2026-12-17 00:17:40 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:17:40 attempt cap reached; still watching status
+2026-12-17 00:18:10 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:18:10 attempt cap reached; still watching status
+2026-12-17 00:18:41 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:18:41 attempt cap reached; still watching status
+2026-12-17 00:19:11 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:19:11 attempt cap reached; still watching status
+2026-12-17 00:19:42 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:19:42 attempt cap reached; still watching status
+2026-12-17 00:20:12 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:20:12 attempt cap reached; still watching status
+2026-12-17 00:20:43 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:20:43 attempt cap reached; still watching status
+2026-12-17 00:21:13 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:21:13 attempt cap reached; still watching status
+2026-12-17 00:21:44 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:21:44 attempt cap reached; still watching status
+2026-12-17 00:22:14 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:22:14 attempt cap reached; still watching status
+2026-12-17 00:22:45 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:22:45 attempt cap reached; still watching status
+2026-12-17 00:23:15 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:23:15 attempt cap reached; still watching status
+2026-12-17 00:23:46 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:23:46 attempt cap reached; still watching status
+2026-12-17 00:24:16 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:24:16 attempt cap reached; still watching status
+2026-12-17 00:24:46 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:24:46 attempt cap reached; still watching status
+2026-12-17 00:25:17 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:25:17 attempt cap reached; still watching status
+2026-12-17 00:25:47 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:25:47 attempt cap reached; still watching status
+2026-12-17 00:26:18 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:26:18 attempt cap reached; still watching status
+2026-12-17 00:26:48 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:26:48 attempt cap reached; still watching status
+2026-12-17 00:27:19 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:27:19 attempt cap reached; still watching status
+2026-12-17 00:27:49 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:27:49 attempt cap reached; still watching status
+2026-12-17 00:28:20 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:28:20 attempt cap reached; still watching status
+2026-12-17 00:28:50 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:28:50 attempt cap reached; still watching status
+2026-12-17 00:29:21 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:29:21 attempt cap reached; still watching status
+2026-12-17 00:29:51 chart is OPEN (best so far 0, attempt 9/8)
+2026-12-17 00:29:51 attempt cap reached; still watching status
+2026-12-17 00:30:22 no chart open
+2026-12-17 00:30:52 no chart open
+2026-12-17 00:31:23 no chart open
+2026-12-17 00:31:53 no chart open
+2026-12-17 00:32:24 no chart open
