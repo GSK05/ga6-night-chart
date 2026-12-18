@@ -10251,3 +10251,7 @@
 2026-12-18 21:16:36 gemini fallback: no usable values
 2026-12-18 21:16:36 attempt failed: RuntimeError could not extract assignment/values (assignment='3976b58ab5ffa7398170a1bb', dates=0)
 2026-12-18 21:16:36 EVENT [error] attempt_failed: Attempt 1/30 failed: RuntimeError: could not extract assignment/values (assignment='3976b58ab5ffa7398170a1bb', dates=0)
+2026-12-18 21:17:08 chart is OPEN (best so far 0, attempt 2/30)
+2026-12-18 21:17:29 extraction incomplete (assignment='3976b58ab5ffa7398170a1bb', 0/? dates; resp=0 nodes=2 tips=0 libs=[]); trying LLM fallback
+2026-12-18 21:17:32 gemini fallback (gemini-3.5-flash-lite): 6 dates
+2026-12-18 21:17:32 after fallback: 6 dates
