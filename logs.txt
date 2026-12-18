@@ -10425,3 +10425,6 @@
 2026-12-18 21:44:28 after fallback: 6 dates
 2026-12-18 21:44:30 graded: 0/12 exact, best mark 0
 2026-12-18 21:44:30 EVENT [warn] graded: Submitted 6 dates: 0/12 exact, best mark 0
+2026-12-18 21:45:02 chart is OPEN (best so far 0, attempt 31/30)
+2026-12-18 21:45:02 attempt cap reached; still watching status
+2026-12-18 21:45:02 EVENT [error] attempt_cap: All 30 attempts used while the chart was open; still watching
