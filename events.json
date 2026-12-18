@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797540265677-actions",
-  "t": "2026-12-17T20:44:25Z",
-  "host": "actions",
-  "level": "error",
-  "kind": "attempt_cap",
-  "text": "All 30 attempts used while the chart was open; still watching"
- },
- {
   "id": "1797543629798-actions",
   "t": "2026-12-17T21:40:29Z",
   "host": "actions",
@@ -474,6 +466,14 @@
  {
   "id": "1797629748065-actions",
   "t": "2026-12-18T21:35:48Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "graded",
+  "text": "Submitted 6 dates: 0/12 exact, best mark 0"
+ },
+ {
+  "id": "1797629806810-actions",
+  "t": "2026-12-18T21:36:46Z",
   "host": "actions",
   "level": "warn",
   "kind": "graded",
