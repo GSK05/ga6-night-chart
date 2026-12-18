@@ -10594,3 +10594,19 @@
 2026-12-18 20:07:41 no chart open
 2026-12-18 20:08:12 no chart open
 2026-12-18 20:08:43 no chart open
+2026-12-18 20:08:43 rebase conflict; will retry on next commit
+2026-12-18 20:09:14 no chart open
+2026-12-18 20:09:45 no chart open
+2026-12-18 20:10:16 no chart open
+2026-12-18 20:10:47 no chart open
+2026-12-18 20:11:18 no chart open
+2026-12-18 20:11:49 no chart open
+2026-12-18 20:12:20 no chart open
+2026-12-18 20:12:51 no chart open
+2026-12-18 20:13:21 no chart open
+2026-12-18 20:13:53 no chart open
+2026-12-18 20:14:23 no chart open
+2026-12-18 20:14:54 no chart open
+2026-12-18 20:15:25 no chart open
+2026-12-18 20:15:56 no chart open
+2026-12-18 20:16:27 no chart open
