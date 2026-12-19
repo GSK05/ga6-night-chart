@@ -11883,3 +11883,5 @@
 2026-12-19 21:58:57 extraction incomplete (assignment='ba4944c5f05d6084dc18c2f3', 0/? dates; resp=0 nodes=2 tips=0 libs=[]); trying LLM fallback
 2026-12-19 21:58:57 gemini fallback (gemini-3.5-flash-lite): 4 dates
 2026-12-19 21:58:57 after fallback: 4 dates
+2026-12-19 21:58:59 graded: 0/12 exact, best mark 0
+2026-12-19 21:58:59 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
