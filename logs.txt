@@ -11759,3 +11759,7 @@
 2026-12-19 21:38:23 after fallback: 4 dates
 2026-12-19 21:38:24 graded: 0/12 exact, best mark 0
 2026-12-19 21:38:24 EVENT [warn] graded: Submitted 4 dates: 0/12 exact, best mark 0
+2026-12-19 21:38:56 chart is OPEN (best so far 0, attempt 8/30)
+2026-12-19 21:39:18 extraction incomplete (assignment='ba4944c5f05d6084dc18c2f3', 0/? dates; resp=0 nodes=2 tips=0 libs=[]); trying LLM fallback
+2026-12-19 21:39:19 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 21:39:19 after fallback: 4 dates
