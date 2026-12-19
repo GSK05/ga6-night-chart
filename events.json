@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797628596224-actions",
-  "t": "2026-12-18T21:16:36Z",
-  "host": "actions",
-  "level": "error",
-  "kind": "attempt_failed",
-  "text": "Attempt 1/30 failed: RuntimeError: could not extract assignment/values (assignment='3976b58ab5ffa7398170a1bb', dates=0)"
- },
- {
   "id": "1797628654420-actions",
   "t": "2026-12-18T21:17:34Z",
   "host": "actions",
@@ -474,6 +466,14 @@
  {
   "id": "1797717258084-actions",
   "t": "2026-12-19T21:54:18Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "graded",
+  "text": "Submitted 4 dates: 0/12 exact, best mark 0"
+ },
+ {
+  "id": "1797717314625-actions",
+  "t": "2026-12-19T21:55:14Z",
   "host": "actions",
   "level": "warn",
   "kind": "graded",
