@@ -11897,3 +11897,6 @@
 2026-12-19 22:02:12 gemini fallback gemini-4-hydrogen HTTP 503
 2026-12-19 22:02:12 attempt failed: RuntimeError could not extract assignment/values (assignment='ba4944c5f05d6084dc18c2f3', dates=0)
 2026-12-19 22:02:12 EVENT [error] attempt_failed: Attempt 30/30 failed: RuntimeError: could not extract assignment/values (assignment='ba4944c5f05d6084dc18c2f3', dates=0)
+2026-12-19 22:02:44 chart is OPEN (best so far 0, attempt 31/30)
+2026-12-19 22:02:44 attempt cap reached; still watching status
+2026-12-19 22:02:44 EVENT [error] attempt_cap: All 30 attempts used while the chart was open; still watching
