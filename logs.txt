@@ -11819,3 +11819,7 @@
 2026-12-19 21:48:40 gemini fallback gemini-4-hydrogen HTTP 503
 2026-12-19 21:48:40 attempt failed: RuntimeError could not extract assignment/values (assignment='ba4944c5f05d6084dc18c2f3', dates=0)
 2026-12-19 21:48:40 EVENT [error] attempt_failed: Attempt 17/30 failed: RuntimeError: could not extract assignment/values (assignment='ba4944c5f05d6084dc18c2f3', dates=0)
+2026-12-19 21:49:12 chart is OPEN (best so far 0, attempt 18/30)
+2026-12-19 21:49:33 extraction incomplete (assignment='ba4944c5f05d6084dc18c2f3', 0/? dates; resp=0 nodes=2 tips=0 libs=[]); trying LLM fallback
+2026-12-19 21:49:34 gemini fallback (gemini-3.5-flash-lite): 4 dates
+2026-12-19 21:49:34 after fallback: 4 dates
