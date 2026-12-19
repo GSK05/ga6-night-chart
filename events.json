@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797628563638-actions",
-  "t": "2026-12-18T21:16:03Z",
-  "host": "actions",
-  "level": "success",
-  "kind": "chart_open",
-  "text": "Chart is OPEN \u2014 actions watcher is extracting and submitting now"
- },
- {
   "id": "1797628596224-actions",
   "t": "2026-12-18T21:16:36Z",
   "host": "actions",
@@ -474,6 +466,14 @@
  {
   "id": "1797717202022-actions",
   "t": "2026-12-19T21:53:22Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "graded",
+  "text": "Submitted 4 dates: 0/12 exact, best mark 0"
+ },
+ {
+  "id": "1797717258084-actions",
+  "t": "2026-12-19T21:54:18Z",
   "host": "actions",
   "level": "warn",
   "kind": "graded",
