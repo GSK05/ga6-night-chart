@@ -1,13 +1,5 @@
 [
  {
-  "id": "1797545366039-actions",
-  "t": "2026-12-17T22:09:26Z",
-  "host": "actions",
-  "level": "error",
-  "kind": "attempt_cap",
-  "text": "All 30 attempts used while the chart was open; still watching"
- },
- {
   "id": "1797548974727-actions",
   "t": "2026-12-17T23:09:34Z",
   "host": "actions",
@@ -478,5 +470,13 @@
   "level": "error",
   "kind": "attempt_failed",
   "text": "Attempt 17/30 failed: RuntimeError: could not extract assignment/values (assignment='ba4944c5f05d6084dc18c2f3', dates=0)"
+ },
+ {
+  "id": "1797716976558-actions",
+  "t": "2026-12-19T21:49:36Z",
+  "host": "actions",
+  "level": "warn",
+  "kind": "graded",
+  "text": "Submitted 4 dates: 0/12 exact, best mark 0"
  }
 ]
